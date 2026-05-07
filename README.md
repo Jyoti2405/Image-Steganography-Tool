@@ -1,12 +1,21 @@
-# Image-Steganography-Tool
+# Image Steganography Tool
 
-Steps to run:
-1. Install dependencies:
-   pip install -r requirements.txt
+A Python-based GUI project for hiding and revealing secret messages inside images using steganography and encryption.
 
-2. Run GUI:
-   python steganography_gui.py
+## Features
+- Hide secret messages inside images
+- Reveal hidden messages
+- AES & Fernet encryption
+- GUI using Tkinter
+- OpenCV image processing
 
-3. Or use:
-   python encode.py
-   python decode.py
+## Technologies Used
+- Python
+- OpenCV
+- Tkinter
+- Cryptography
+
+## Installation
+
+```bash
+pip install -r requirements.txt
